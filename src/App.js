@@ -1,5 +1,7 @@
 import './App.css'
 
+import Greetings from './components/Greetings'
+
 const languageGreetingsList = [
   {
     id: 'bfdf40eb-eec9-4a66-a493-752fe689f0d0',
@@ -24,7 +26,6 @@ const languageGreetingsList = [
   },
 ]
 
-// Replace your code here
-const App = () => <h1>Hello World</h1>
+const App = () => <Greetings languageGreetingsList={languageGreetingsList} />
 
 export default App
