@@ -11,7 +11,7 @@ const Language = props => {
   return (
     <li className="language-item">
       <button
-        className={btnStyleName}
+        className={`btn ${btnStyleName}`}
         type="button"
         onClick={changeActiveLanguage}
       >

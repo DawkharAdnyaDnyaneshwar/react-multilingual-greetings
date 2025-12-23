@@ -1,0 +1,19 @@
+.language-item {
+  margin: 30px;
+}
+
+.btn {
+  padding: 5px 15px 5px 15px;
+  border-radius: 25px;
+  border: 2px solid #db1c48;
+}
+
+.active-btn {
+  color: #ffffff;
+  background-color: #db1c48;
+}
+
+.inactive-btn {
+  background-color: #ffffff;
+  color: #db1c48;
+}
